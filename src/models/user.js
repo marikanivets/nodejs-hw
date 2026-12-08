@@ -17,6 +17,11 @@ const userSchema = new Schema(
       required: true,
       minlength: 8,
     },
+    avatar: {
+      type: String,
+      required: false,
+      default: 'https://goit.global',
+    },
   },
   {
     timestamps: true,
